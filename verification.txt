@@ -1,0 +1,28 @@
+VERIFICATION - 13 December 2026
+
+Completed in this review:
+- Compared source against Moodle coursework requirements and template.
+- Added Kristian Kosev, 24180121 and the project topic to Help > About.
+- Added full name and faculty number to the application title.
+- Compiled current Java sources targeting Java 8 and rebuilt the JAR.
+  JDK 17 reports the expected bootstrap-classpath warning for target 8.
+- Installed SQL Server 2025 Express (SQLEXPRESS).
+- Confirmed TCP/IP enabled and current port 56439 reachable.
+- Added Windows sign-in and Microsoft JDBC 13.6.3 with native libraries.
+- Launched the rebuilt JAR using Java 17 on the Windows desktop.
+- Created GameCollection database and dbo.games table from the UI.
+- Successfully loaded the empty table from Microsoft SQL Server.
+- Inserted Portal 2 / PC / Puzzle / 2011 / 9.99 through the UI.
+- Closed and reopened the app, loaded the table, and verified persistence.
+- Selected that test row, confirmed DELETE, and verified zero rows remained.
+- Opened About and visually verified name, faculty number and topic.
+
+Remaining for submission:
+- Record and upload the required 30-60 second demonstration video.
+- Publish the public GitHub repository with the university email address.
+- Send the submission email with repository/video links and group.
+
+The successful run used the actual Windows desktop user. The restricted
+command environment cannot supply that user's Windows authentication token,
+so database operations were verified in the running Java application.
+No submission email has been sent.

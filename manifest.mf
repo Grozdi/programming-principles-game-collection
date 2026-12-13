@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: GameCollection
+Class-Path: lib/mssql-jdbc-13.6.3.jre8.jar
+

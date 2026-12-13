@@ -1,0 +1,6 @@
+*.log
+*.tmp
+*.lnk
+.DS_Store
+Thumbs.db
+db.local.properties
