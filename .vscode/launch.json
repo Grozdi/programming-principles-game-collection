@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Game Collection",
+            "request": "launch",
+            "mainClass": "GameCollection",
+            "vmArgs": "-Djava.library.path=lib",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
